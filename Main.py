@@ -10,7 +10,7 @@ class SchedulerMain:
         self.schedule = self.load_tasks()
         self.journal = self.load_journal()
         self.variants = None
-        self.filtration = Filtration(current_schedule=self.schedule)
+        self.filtration = Filtration()
 
     def load_tasks(self):
         try:
@@ -503,7 +503,7 @@ with st.expander(""):
     
     with st.form("generation_form"):
         if st.form_submit_button(label = "Generate Schedules"):
-            summary = app.filtration.process_tasks()
+            summary = app.filtration.process_tasks(app.schedule.tasks)
             optimized_schedule_text = app.filtration.generate_schedule_text(summary, app.journal.reflections)
             app.variants = app.filtration.extract_variants(optimized_schedule_text)
             st.rerun()

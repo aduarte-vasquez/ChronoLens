@@ -1,3 +1,33 @@
 {
-  "reflections": []
+  "reflections": [
+    {
+      "id": "e0dda8c3-2dd7-445c-b95e-f65943d58c37",
+      "day": "Monday",
+      "completed": [
+        {
+          "id": "479da707-65a0-4bb0-bdaf-188c33c26ce5",
+          "name": "Work Meeting",
+          "day_of_the_week": "Monday",
+          "start_time": "08:00",
+          "duration_minutes": 60,
+          "is_flexible": true,
+          "energy_level": 4
+        }
+      ],
+      "incomplete": [
+        {
+          "id": "b0d8de1b-76c0-4ddc-b0b6-e52c8277b6af",
+          "name": "Work",
+          "day_of_the_week": "Monday",
+          "start_time": "09:00",
+          "duration_minutes": 240,
+          "is_flexible": false,
+          "energy_level": 6
+        }
+      ],
+      "success_score": 3,
+      "notes": "",
+      "trigger_notes": "Boredom"
+    }
+  ]
 }

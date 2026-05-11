@@ -21,25 +21,7 @@
     {
       "id": "b0d8de1b-76c0-4ddc-b0b6-e52c8277b6af",
       "name": "Work",
-      "day_of_the_week": "Tuesday",
-      "start_time": "10:00",
-      "duration_minutes": 240,
-      "is_flexible": false,
-      "energy_level": 6
-    },
-    {
-      "id": "953627ca-0c01-49be-8970-4973f6733e03",
-      "name": "Deep Work",
-      "day_of_the_week": "Wednesday",
-      "start_time": "09:00",
-      "duration_minutes": 240,
-      "is_flexible": false,
-      "energy_level": 4
-    },
-    {
-      "id": "24733c5f-2c5b-44a9-a4bf-9b8c9a7182a3",
-      "name": "Work",
-      "day_of_the_week": "Thursday",
+      "day_of_the_week": "Monday",
       "start_time": "09:00",
       "duration_minutes": 240,
       "is_flexible": false,
@@ -65,16 +47,16 @@
     },
     {
       "id": "9380b6ae-ee49-47ff-bd4b-e7a70bd33f5f",
-      "name": "Service",
+      "name": "Exam",
       "day_of_the_week": "Wednesday",
       "start_time": "19:30",
       "duration_minutes": 120,
-      "is_flexible": true,
+      "is_flexible": false,
       "energy_level": 4
     },
     {
       "id": "7b1d1826-7aa2-4260-8710-89d4ebeb83cf",
-      "name": "Work Session",
+      "name": "Work",
       "day_of_the_week": "Thursday",
       "start_time": "16:00",
       "duration_minutes": 150,
@@ -82,17 +64,8 @@
       "energy_level": 6
     },
     {
-      "id": "00b34f6f-e2eb-4796-ab38-fce0e4e40b40",
-      "name": "Ceremony",
-      "day_of_the_week": "Friday",
-      "start_time": "13:30",
-      "duration_minutes": 150,
-      "is_flexible": false,
-      "energy_level": 8
-    },
-    {
       "id": "953316a0-2362-4154-980d-2dafb148eb09",
-      "name": "Celebration",
+      "name": "Family Outing",
       "day_of_the_week": "Saturday",
       "start_time": "12:00",
       "duration_minutes": 240,
@@ -107,6 +80,33 @@
       "duration_minutes": 45,
       "is_flexible": true,
       "energy_level": 6
+    },
+    {
+      "id": "479da707-65a0-4bb0-bdaf-188c33c26ce5",
+      "name": "Work Meeting",
+      "day_of_the_week": "Monday",
+      "start_time": "08:00",
+      "duration_minutes": 60,
+      "is_flexible": true,
+      "energy_level": 4
+    },
+    {
+      "id": "100e3ba4-5385-4da4-948e-559e1492dc61",
+      "name": "Study for a Quiz",
+      "day_of_the_week": "Tuesday",
+      "start_time": "20:00",
+      "duration_minutes": 30,
+      "is_flexible": true,
+      "energy_level": 5
+    },
+    {
+      "id": "2c0c638b-e282-4bdf-885a-2b0fb879aff2",
+      "name": "Work ",
+      "day_of_the_week": "Tuesday",
+      "start_time": "08:00",
+      "duration_minutes": 30,
+      "is_flexible": false,
+      "energy_level": 3
     }
   ]
 }
