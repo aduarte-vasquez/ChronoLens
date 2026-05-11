@@ -278,7 +278,7 @@ class SchedulerMain:
                 trigger_notes=triggers
             )
 
-            if len(self.journal.reflections) > 7:
+            if len(self.journal.reflections) >= 7:
                 self.journal.reflections = self.journal.reflections[-7:]
             else:
                 self.journal.reflections.append(reflection)

@@ -1,3 +1,112 @@
 {
-  "tasks": []
+  "tasks": [
+    {
+      "id": "d47dfca1-c9ad-4b37-9cd5-07d4f8850622",
+      "name": "Work",
+      "day_of_the_week": "Sunday",
+      "start_time": "18:00",
+      "duration_minutes": 90,
+      "is_flexible": true,
+      "energy_level": 6
+    },
+    {
+      "id": "df6943c4-64c7-4700-9d85-4bd74bc123d9",
+      "name": "Senior Design Project",
+      "day_of_the_week": "Sunday",
+      "start_time": "19:30",
+      "duration_minutes": 90,
+      "is_flexible": true,
+      "energy_level": 7
+    },
+    {
+      "id": "b0d8de1b-76c0-4ddc-b0b6-e52c8277b6af",
+      "name": "Work",
+      "day_of_the_week": "Tuesday",
+      "start_time": "10:00",
+      "duration_minutes": 240,
+      "is_flexible": false,
+      "energy_level": 6
+    },
+    {
+      "id": "953627ca-0c01-49be-8970-4973f6733e03",
+      "name": "Deep Work",
+      "day_of_the_week": "Wednesday",
+      "start_time": "09:00",
+      "duration_minutes": 240,
+      "is_flexible": false,
+      "energy_level": 4
+    },
+    {
+      "id": "24733c5f-2c5b-44a9-a4bf-9b8c9a7182a3",
+      "name": "Work",
+      "day_of_the_week": "Thursday",
+      "start_time": "09:00",
+      "duration_minutes": 240,
+      "is_flexible": false,
+      "energy_level": 6
+    },
+    {
+      "id": "019b34b6-dcb7-4aae-b0f2-5f0cad23c8f4",
+      "name": "Work",
+      "day_of_the_week": "Friday",
+      "start_time": "09:00",
+      "duration_minutes": 240,
+      "is_flexible": false,
+      "energy_level": 6
+    },
+    {
+      "id": "240c33e0-14fd-4105-9bbe-bcfe411cbd8f",
+      "name": "Study",
+      "day_of_the_week": "Tuesday",
+      "start_time": "20:00",
+      "duration_minutes": 90,
+      "is_flexible": true,
+      "energy_level": 7
+    },
+    {
+      "id": "9380b6ae-ee49-47ff-bd4b-e7a70bd33f5f",
+      "name": "Service",
+      "day_of_the_week": "Wednesday",
+      "start_time": "19:30",
+      "duration_minutes": 120,
+      "is_flexible": true,
+      "energy_level": 4
+    },
+    {
+      "id": "7b1d1826-7aa2-4260-8710-89d4ebeb83cf",
+      "name": "Work Session",
+      "day_of_the_week": "Thursday",
+      "start_time": "16:00",
+      "duration_minutes": 150,
+      "is_flexible": false,
+      "energy_level": 6
+    },
+    {
+      "id": "00b34f6f-e2eb-4796-ab38-fce0e4e40b40",
+      "name": "Ceremony",
+      "day_of_the_week": "Friday",
+      "start_time": "13:30",
+      "duration_minutes": 150,
+      "is_flexible": false,
+      "energy_level": 8
+    },
+    {
+      "id": "953316a0-2362-4154-980d-2dafb148eb09",
+      "name": "Celebration",
+      "day_of_the_week": "Saturday",
+      "start_time": "12:00",
+      "duration_minutes": 240,
+      "is_flexible": false,
+      "energy_level": 8
+    },
+    {
+      "id": "b8e4890a-4be2-451d-bd71-d851430543f3",
+      "name": "Study",
+      "day_of_the_week": "Saturday",
+      "start_time": "19:00",
+      "duration_minutes": 45,
+      "is_flexible": true,
+      "energy_level": 6
+    }
+  ]
 }
