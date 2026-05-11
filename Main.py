@@ -279,6 +279,7 @@ class SchedulerMain:
             )
 
             if len(self.journal.reflections) >= 7:
+                self.journal.reflections.append(reflection)
                 self.journal.reflections = self.journal.reflections[-7:]
             else:
                 self.journal.reflections.append(reflection)

@@ -1,35 +1,6 @@
 {
   "reflections": [
     {
-      "id": "2728819b-5fe6-4d03-9528-4819075c1e69",
-      "day": "Sunday",
-      "completed": [
-        {
-          "id": "d47dfca1-c9ad-4b37-9cd5-07d4f8850622",
-          "name": "Work",
-          "day_of_the_week": "Sunday",
-          "start_time": "18:00",
-          "duration_minutes": 90,
-          "is_flexible": true,
-          "energy_level": 6
-        }
-      ],
-      "incomplete": [
-        {
-          "id": "df6943c4-64c7-4700-9d85-4bd74bc123d9",
-          "name": "Senior Design Project",
-          "day_of_the_week": "Sunday",
-          "start_time": "19:30",
-          "duration_minutes": 90,
-          "is_flexible": true,
-          "energy_level": 7
-        }
-      ],
-      "success_score": 3,
-      "notes": "",
-      "trigger_notes": "Boredom, Social Media"
-    },
-    {
       "id": "9ced565d-0008-491c-832c-537f77d8ff61",
       "day": "Sunday",
       "completed": [
