@@ -11,29 +11,6 @@ class Filtration:
 
         self.tasks = current_schedule.tasks if current_schedule else []
     
-    def get_tasks_by_day(self, day):
-        days_tasks = []
-        for task in self.tasks:
-            if task.day_of_the_week == day:
-                days_tasks.append(task)
-        
-        return days_tasks
-    
-    def get_quick_wins(self, max_minutes: int = 15):
-        quick_tasks = []
-        for task in self.tasks:
-            if task.duration_minutes <= max_minutes:
-                quick_tasks.append(task)
-
-        return quick_tasks
-    
-    def get_high_energy(self, threshold: int = 7):
-        high_energy_tasks = []
-        for task in self.tasks:
-            if task.energy_level >= threshold:
-                high_energy_tasks.append(task)
-        
-        return high_energy_tasks
     
     def process_tasks(self):
         days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"]
@@ -166,28 +143,3 @@ class Filtration:
         except Exception as e:
             print(f"Validation Error: {e}")
             return None
-    
-
-    def find_by_id(self, task_id):
-        for task in self.current_schedule.tasks:
-            if task.id == task_id:
-                return task
-    
-    def find_by_status(self, status):
-        for task in self.current_schedule.tasks:
-            if task.is_completed == status:
-                return task
-    
-    def complete_task(self, task_id):
-        task = self.find_by_id(task_id)
-        task.is_completed = True
-        return self.current_schedule
-    
-    def load_tasks(self):
-        try:
-            with open("tasks.json", "r") as f:
-                schedule = Schedule.model_validate_json(f.read())
-        except (FileNotFoundError, ValueError):
-            schedule = Schedule(events=[])
-        
-        return schedule

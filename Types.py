@@ -22,8 +22,6 @@ class Task(BaseModel):
         start = datetime.strptime(self.start_time, "%H:%M")
         end = start + timedelta(minutes=self.duration_minutes)
         return end.strftime("%I:%M %p")
-    
-    is_completed: bool = False
 
 class Schedule(BaseModel):
     tasks: List[Task]
