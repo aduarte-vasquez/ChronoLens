@@ -102,7 +102,7 @@ class SchedulerMain:
 
         c1, c2 = st.columns([6, 1])
         with c2:
-            if st.button("Clear All", help="Delete entire weekly schedule", use_container_width=True):
+            if st.button("Clear All", key=f"ca_{prefix}", help="Delete entire weekly schedule", use_container_width=True):
                 self.schedule = Schedule(tasks=[])
                 self.save_all()
                 st.rerun()
