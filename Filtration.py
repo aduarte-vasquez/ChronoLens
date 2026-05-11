@@ -17,7 +17,7 @@ class Filtration:
         summary = ""
 
         for day in days:
-            tasks = self.get_tasks_by_day(day)
+            tasks = [task for task in self.tasks if task.day_of_the_week == day]
 
             if not tasks:
                 summary += f"{day}: None\n"
